@@ -16,7 +16,7 @@ when the world is offline.
 | Path | What it is |
 | - | - |
 | `astro.config.mjs` | Site + base path (`/thelastcelestial/`) |
-| `package.json` | Astro ^7.29.7; dev/build/preview scripts |
+| `package.json` | Astro ^7.2.8; dev/build/preview scripts |
 | `src/config.ts` | The one file for server addresses and feeds |
 | `src/layouts/` | Page shell, header nav, footer |
 | `src/components/` | Live player widget, live map embed |
