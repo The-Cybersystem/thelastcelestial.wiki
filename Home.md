@@ -24,7 +24,7 @@ governance, lore, mods — live on the [live site](https://the-cybersystem.githu
 | **Community** | Invite-only; joining runs through the Discord (whitelist + pack archive by hand). |
 | **Governance** | Managed democracy — votes, the review panel, the weekly mod cadence. Rules on the site. |
 | **Security** | Reporting policy and channels in [`SECURITY.md`](https://github.com/The-Cybersystem/thelastcelestial/blob/main/SECURITY.md). |
-| **This wiki** | Project-facing: [[Repository]] · [[Contributing]] · [[Roadmap]]. |
+| **This wiki** | Project-facing: [[Repository]] · [[Contributing]] · [[Roadmap]] — maintainer-maintained; edits suggested via issue or Discord |
 
 The numbers above drift as the world moves; when they change, update this page
 with the date. The site itself always carries the live values.
