@@ -1,5 +1,3 @@
-# Contributing
-
 *Content that pages the world, and code that ships the site, are both welcomed
 the same way — a clean pull request to `main`.*
 
