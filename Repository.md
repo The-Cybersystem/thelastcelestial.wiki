@@ -1,5 +1,3 @@
-# Repository
-
 *How The Last Celestial's source is built — an Astro static site that turns
 markdown into the community site, published to GitHub Pages.*
 
