@@ -1,21 +1,21 @@
 **The Last Celestial**
 
-- [[Home]]
-  - [[Home#current-status|Current Status]]
-  - [[Home#quick-links|Quick Links]]
-- [[Repository]]
-  - [[Repository#what-it-is|What It Is]]
-  - [[Repository#layout|Layout]]
-  - [[Repository#writing-a-page|Writing a Page]]
-  - [[Repository#deploy|Deploy]]
-  - [[Repository#the-mod-list|The Mod List]]
-  - [[Repository#running-locally|Running Locally]]
-- [[Contributing]]
-  - [[Contributing#whats-welcome|What's Welcome]]
-  - [[Contributing#the-flow|The Flow]]
-  - [[Contributing#local-dev|Local Dev]]
-  - [[Contributing#this-wiki|This Wiki]]
-- [[Roadmap]]
-  - [[Roadmap#current-state|Current State]]
-  - [[Roadmap#what-is-not-planned|What Is Not Planned]]
-  - [[Roadmap#where-ideas-go|Where Ideas Go]]
+- [Home](Home)
+  - [Current Status](Home#current-status)
+  - [Quick Links](Home#quick-links)
+- [Repository](Repository)
+  - [What It Is](Repository#what-it-is)
+  - [Layout](Repository#layout)
+  - [Writing a Page](Repository#writing-a-page)
+  - [Deploy](Repository#deploy)
+  - [The Mod List](Repository#the-mod-list)
+  - [Running Locally](Repository#running-locally)
+- [Contributing](Contributing)
+  - [What's Welcome](Contributing#whats-welcome)
+  - [The Flow](Contributing#the-flow)
+  - [Local Dev](Contributing#local-dev)
+  - [This Wiki](Contributing#this-wiki)
+- [Roadmap](Roadmap)
+  - [Current State](Roadmap#current-state)
+  - [What Is Not Planned](Roadmap#what-is-not-planned)
+  - [Where Ideas Go](Roadmap#where-ideas-go
